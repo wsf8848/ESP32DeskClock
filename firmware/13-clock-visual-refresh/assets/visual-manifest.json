@@ -1,0 +1,54 @@
+{
+  "fonts": [
+    [
+      8,
+      "bahnschrift.ttf",
+      104,
+      "0123456789:-"
+    ],
+    [
+      9,
+      "bahnschrift.ttf",
+      30,
+      "0123456789-"
+    ],
+    [
+      10,
+      "bahnschrift.ttf",
+      20,
+      "0123456789.-"
+    ],
+    [
+      11,
+      "msyh.ttc",
+      15,
+      "星期日一二三四五六未同步"
+    ],
+    [
+      12,
+      "bahnschrift.ttf",
+      46,
+      "0123456789-"
+    ],
+    [
+      13,
+      "bahnschrift.ttf",
+      17,
+      "°C"
+    ],
+    [
+      14,
+      "msyh.ttc",
+      13,
+      "湿度%°0123456789-/ 晴间多云阴雾毛细小中大暴雷阵雨雪冰粒冻沙尘未知更新失败缓存天气离线"
+    ]
+  ],
+  "glyph_count": 110,
+  "new_alpha_bytes": 119560,
+  "screen": [
+    320,
+    240
+  ],
+  "music_portal_font_ids_unchanged": true,
+  "font_license": "Windows font raster personal device prototype; review font rights before commercial redistribution."
+}

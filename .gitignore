@@ -1,0 +1,26 @@
+# 生成文件、设备数据与本机配置
+**/__pycache__/
+**/*.pyc
+**/build/
+**/sdkconfig
+**/*.exe
+**/*.bin
+**/*.elf
+**/*.map
+**/*.pack
+**/*.rgb565
+**/*.log
+**/flash-inputs/
+**/backup*/
+**/state/
+**/.env
+**/*.pem
+**/*.key
+/diagnostics/
+/releases/
+/ESP32-S3-Touch-LCD-2.8-V2-Demo/
+/ESP32AIController-main/
+*.zip
+*.pdf
+**/tools/test_with_lab_hotspot.ps1
+**/evidence/

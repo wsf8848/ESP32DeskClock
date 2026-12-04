@@ -1,0 +1,47 @@
+{
+  "screen": [
+    320,
+    240
+  ],
+  "original": [
+    320,
+    280
+  ],
+  "method": "native recomposition, not whole-image scaling",
+  "glyph_count": 21010,
+  "fonts": [
+    [
+      "bahnschrift.ttf",
+      84
+    ],
+    [
+      "bahnschrift.ttf",
+      35
+    ],
+    [
+      "bahnschrift.ttf",
+      15
+    ],
+    [
+      "msyh.ttc",
+      12
+    ],
+    [
+      "msyhbd.ttc",
+      13
+    ],
+    [
+      "msyh.ttc",
+      11
+    ],
+    [
+      "bahnschrift.ttf",
+      42
+    ],
+    [
+      "msyh.ttc",
+      10
+    ]
+  ],
+  "license_note": "Windows font rasters for personal prototype; review redistribution rights before commercial distribution."
+}

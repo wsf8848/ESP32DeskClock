@@ -1,0 +1,12 @@
+menu "Bee desktop clock"
+config CLOCK_LIVE_DEFAULT
+    bool "Start real-data mode (keep disabled until static UI accepted)"
+    default n
+config CLOCK_LCD_ROTATE_180
+    bool "Reverse landscape direction"
+    default n
+config CLOCK_BACKLIGHT_PERCENT
+    int "LCD backlight brightness"
+    range 1 100
+    default 70
+endmenu
